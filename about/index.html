@@ -1,1982 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PZLP2QFYWB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-PZLP2QFYWB');
-</script>
-
-  <!--meta-->
-  <title>Aaditya Vardhan Narain | Portfolio</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZLP2QFYWB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PZLP2QFYWB');
+  </script>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Hey There, if you stumbled onto this website then you are in for a treat, my name is Aaditya, you already know this i guess. Well Happy exploring the page. ">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:type" content="product">
-  <meta property="og:url" content="https://Aaditya_Narain.github.io">
-  <meta property="og:title" content="Aaditya Vardhan Narain | Software Developer | Portfolio">
-  <meta property="og:description" content="Hey There, if you stumbled onto this website then you are in for a treat, my name is Aaditya, you already know this i guess. Well Happy exploring the page. ">
-  <meta property="og:image" content="./config/assets/avatars/narain.jpg">
-  <meta property="og:image:secure_url" content="./config/assets/avatars/narain.jpg">
-  <meta property="og:site_name" content="Aaditya Vardhan Narain | Software Developer | Portfolio">
-  <meta name="twitter:card" content="photo">
+  <title>Aaditya Vardhan Narain | Software Developer</title>
+  <meta name="description" content="I am a software developer and HCI researcher at IIIT Hyderabad working on affective computing and virtual reality.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aaditya Vardhan Narain | Software Developer">
+  <meta property="og:description" content="I am a software developer and HCI researcher at IIIT Hyderabad working on affective computing and virtual reality.">
+  <meta property="og:site_name" content="Aaditya Vardhan Narain">
+  <meta property="og:image" content="config/assets/avatars/narain.jpg">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:creator" content="@Aaditya_Narain">
-  <meta name="twitter:title" content="Aaditya Vardhan Narain | Software Developer | Portfolio">
-  <meta name="twitter:description" content="Hey There, if you stumbled onto this website then you are in for a treat, my name is Aaditya, you already know this i guess. Well Happy exploring the page. ">
-  <meta name="twitter:image" content="./config/assets/avatars/narain.jpg">
-  <meta name="twitter:image:width" content="200">
-  <meta name="twitter:image:height" content="200">
-  <meta name="keywords" content="Aaditya Vardhan Narain, java, unity, python, c, javascript, git, html, css, mysql, mongodb, linux, docker, nginx, react, nodejs, postman, flask, nextjs, sqlite, csharp" />
-  <link href="https://Aaditya_Narain.github.io" rel="canonical">
-  <!--meta-->
-
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./src/images/user.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./src/css/style.css">
-
-  <!--
-    - google font link
-  -->
+  <meta name="keywords" content="Aaditya Vardhan Narain, HCI, personality computing, VR, software developer">
+  <link rel="icon" href="src/images/user.ico" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/css/site.css">
 </head>
 
-<body>
+<body data-root="">
 
-  <!--
-    - #MAIN
-  -->
+  <div class="wrap layout">
+    <aside class="site-menu" id="site-menu" aria-label="Site menu">
+      <div class="menu-top mobile-only">
+        <span class="brand-name">Aaditya Vardhan Narain</span>
+        <button type="button" class="icon-btn" data-close-menu aria-label="Close menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="mobile-only menu-search"><div class="search" data-search>
+  <label class="search-box" for="menu-search">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <span class="sr-only">Search the site</span>
+    <input id="menu-search" type="search" placeholder="Search notes, projects, papers" autocomplete="off">
+  </label>
+  <ul class="search-results" hidden></ul>
+</div></div>
+      <div class="menu-group">
+      <p class="menu-label">Navigate</p>
+      <nav class="menu-list" aria-label="Navigate">
+        <a href="index.html" class="active" aria-current="page">Main page</a>
+        <a href="resume.html">Resume</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html#teaching">Teaching</a>
+        <a href="resume.html#extra-curricular">Extra-curricular</a>
+      </nav>
+      </div>
+      <div class="menu-group">
+      <p class="menu-label">Notebook</p>
+      <nav class="menu-list" aria-label="Notebook">
+        <a href="notebook/index.html#notes">Notes</a>
+        <a href="notebook/index.html#essays">Essays</a>
+        <a href="notebook/topics.html">All topics</a>
+        <a href="notebook/index.html" data-random>Random page</a>
+      </nav>
+      </div>
+      <div class="menu-group menu-group-tools">
+      <p class="menu-label">Tools</p>
+      <nav class="menu-list" aria-label="Tools">
+        <a href="config/assets/docs/portfolio.pdf">Download CV (PDF)</a>
+        <a href="https://github.com/AadityaNarain2003/AadityaNarain2003.github.io">View source</a>
+        <a href="mailto:aaditya.narain.avna@gmail.com">Contact</a>
+      </nav>
+      </div>
+      <div class="menu-buttons mobile-only">
+<a href="https://www.instagram.com/aaditya_narain/">Instagram</a><a href="https://www.linkedin.com/in/aaditya-vardhan-narain-9142581b5">LinkedIn</a>        <a class="primary" href="config/assets/docs/portfolio.pdf">CV</a>
+      </div>
+    </aside>
 
-  <main>
+    <main id="content" class="content">
+<h1 class="page-title">Aaditya Vardhan Narain</h1>
+<p class="page-subtitle">From the personal encyclopedia of a software developer</p>
 
-    <!--
-      - #SIDEBAR
-    -->
+<div class="lead">
+  <div class="lead-first prose"><p>Hey !!!
+I am a software developer and researcher at the International Institute of Information Technology, Hyderabad, where I am pursuing a B.Tech and an M.S. by Research in Computer Science &amp; Engineering.</p></div>
 
-    <!-- sidebar.jinja -->
-<aside class="sidebar" data-sidebar>
+  <table class="infobox">
+    <caption>Aaditya Vardhan Narain</caption>
+    <tbody>
+      <tr><td colspan="2" class="infobox-photo">
+        <img src="config/assets/avatars/narain.jpg" alt="Portrait of Aaditya Vardhan Narain">
+      </td></tr>
+      <tr><th scope="row">Role</th><td>Software developer, researcher</td></tr>
+      <tr><th scope="row">Education</th><td>IIIT Hyderabad<br><span class="muted">B.Tech + M.S. by Research, 2022–2027</span></td></tr>
+      <tr><th scope="row">Lab</th><td>SERC, IIIT Hyderabad</td></tr>
+      <tr><th scope="row">Fields</th><td>HCI · Affective Computing · VR · Gamification</td></tr>
+      <tr><th scope="row">Upcoming</th><td>SWE III, Google India (2027)</td></tr>
+      <tr><th scope="row">Location</th><td>Hyderabad, India</td></tr>
+      <tr><th scope="row">Links</th><td><a href="https://github.com/AadityaNarain2003">GitHub</a> · <a href="https://www.linkedin.com/in/aaditya-vardhan-narain-9142581b5">LinkedIn</a> · <a href="config/assets/docs/portfolio.pdf">CV</a></td></tr>
+    </tbody>
+  </table>
 
-  <div class="sidebar-info">
+  <div class="lead-rest prose">
+    
+<p>My research at the SERC lab, with Dr. Raman Saxena and Dr. Raghu Reddy, sits at the intersection of human–computer interaction, affective computing and virtual reality.</p>
+<p>In 2026 I  was a software engineering intern at Google India, working with spatial modeling team at PIE in the Google Cloud AI2 division. I also like building full-stack systems, and have taught over 900 students as a teaching assistant, and won Megathon 2025.</p>
+    <nav class="toc" aria-label="Contents">
+      <p class="toc-title">Contents</p>
+      <ol>
+<li><a href="#now">Currently</a></li><li><a href="#research">Research</a></li><li><a href="#projects">Selected projects</a></li><li><a href="#early-life">Early life</a></li><li><a href="#co-curricular-life">Co-curricular life</a></li><li><a href="#notebook">From the notebook</a></li>      </ol>
+    </nav>
+  </div>
+</div>
 
-    <figure class="avatar-box">
-      <img src="./config/assets/avatars/narain.jpg" alt="Aaditya Vardhan Narain" width="80" style="border-radius: 10px;object-fit: cover;">
-    </figure>
 
-    <div class="info-content">
-      <h1 class="name" title="Aaditya Vardhan Narain">Aaditya Vardhan Narain</h1>
-
-      <p class="title">Software Developer</p>
-    </div>
-
-    <button class="info_more-btn" data-sidebar-btn>
-      <span>Show Contacts</span>
-
-      <ion-icon name="chevron-down"></ion-icon>
-    </button>
+<section class="section" id="now" data-mobile="open">
+  <div class="section-head">
+    <h2>Currently</h2>
+    <button type="button" class="section-toggle" aria-expanded="true" aria-label="Show or hide Currently"><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+<div class="card">  <p class="eyebrow">Research</p>
+  <p class="card-title">Affective Computing with the aid of VR</p>
+<p class="card-text">SERC lab, IIIT Hyderabad · since April 2024</p></div><div class="card">  <p class="eyebrow">Upcoming</p>
+  <p class="card-title">Google India</p>
+<p class="card-text">July 2027</p></div></div>
 
   </div>
-
-  <div class="sidebar-info_more">
-
-    <div class="separator"></div>
-
-    <ul class="contacts-list">
-
-      <li class="contact-item">
-
-        <div class="icon-box">
-          <ion-icon name="mail-outline"></ion-icon>
-        </div>
-
-        <div class="contact-info">
-          <p class="contact-title">Email</p>
-
-          <a href="mailto:aaditya.narain.avna@gmail.com" class="contact-link">aaditya.narain.avna@gmail.com</a>
-        </div>
-
-      </li>
-
-      <li class="contact-item">
-
-        <div class="icon-box">
-          <ion-icon name="phone-portrait-outline"></ion-icon>
-        </div>
-
-        <div class="contact-info">
-          <p class="contact-title">Phone</p>
-
-          <a href="tel:" class="contact-link"></a>
-        </div>
-
-      </li>
-
-      <li class="contact-item">
-
-        <div class="icon-box">
-          <ion-icon name="calendar-outline"></ion-icon>
-        </div>
-
-        <div class="contact-info">
-          <p class="contact-title">Birthday</p>
-
-          <time datetime=""></time>
-        </div>
-
-      </li>
-
-      <li class="contact-item">
-
-        <div class="icon-box">
-          <ion-icon name="location-outline"></ion-icon>
-        </div>
-
-        <div class="contact-info">
-          <p class="contact-title">Location</p>
-
-          <address>Hyderabad, India</address>
-        </div>
-
-      </li>
-
-    </ul>
-
-    <div class="separator"></div>
-
-    <ul class="social-list">
-
-      
-      <li class="social-item">
-        <a href="https://www.instagram.com/aaditya_narain/" class="social-link" , target="_blank">
-          <ion-icon name="logo-instagram"></ion-icon>
-        </a>
-      </li>
-      
-      <li class="social-item">
-        <a href="https://www.linkedin.com/in/aaditya-vardhan-narain-9142581b5" class="social-link" , target="_blank">
-          <ion-icon name="logo-linkedin"></ion-icon>
-        </a>
-      </li>
-      
-      <li class="social-item">
-        <a href="https://github.com/AadityaNarain2003" class="social-link" , target="_blank">
-          <ion-icon name="logo-github"></ion-icon>
-        </a>
-      </li>
-      
-
-    </ul>
+</section>
+<section class="section" id="research" data-mobile="open">
+  <div class="section-head">
+    <h2>Research</h2>
+<a class="section-more" href="research.html">All research →</a>    <button type="button" class="section-toggle" aria-expanded="true" aria-label="Show or hide Research"><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+  </div>
+  <div class="section-body">
+    <ol class="refs-list">
+  <li id="inferring-openness-to-experience-from-behavioral-signals-in-a-virtual-reality-art-gallery">
+    <span class="ref-num">[1]</span>
+    <div>
+      <p class="ref-title">Inferring Openness to Experience from Behavioral Signals in a Virtual Reality Art Gallery</p>
+      <p class="ref-meta">
+        <span class="chip">ICMI 2026</span>
+<a href="config/assets/docs/ICMI_Camera_Ready.pdf">PDF</a>      </p>
+    </div>
+  </li>
+  <li id="the-poms-effect">
+    <span class="ref-num">[2]</span>
+    <div>
+      <p class="ref-title">The POMS effect</p>
+      <p class="ref-meta">
+        <span class="chip">ICVR 2025</span>
+<a href="config/assets/docs/POMS_Camera_Ready.pdf">PDF</a>      </p>
+    </div>
+  </li>
+</ol>
 
   </div>
-
-</aside>
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <!-- navbar.jinja -->
-<nav class="navbar">
-
-  <ul class="navbar-list">
-
-    <li class="navbar-item">
-      <button class="navbar-link  active" data-nav-link>About</button>
-    </li>
-
-    <li class="navbar-item">
-      <button class="navbar-link" data-nav-link>Resume</button>
-    </li>
-
-    <li class="navbar-item">
-      <button class="navbar-link" data-nav-link>Projects</button>
-    </li>
-
-    <!--
-    <li class="navbar-item">
-      <button class="navbar-link" data-nav-link>Blogs</button>
-    </li>
-
-    <li class="navbar-item">
-      <button class="navbar-link" data-nav-link>Contact</button>
-    </li>
-    -->
-
-  </ul>
-
-</nav>
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <!-- about.jinja -->
-<article class="about  active" data-page="about">
-
-  <header>
-    <h2 class="h2 article-title">About me</h2>
-  </header>
-
-  <section class="about-text">
-
-    
-    
-    <p>Hey There, if you stumbled onto this website then you are in for a treat, my name is Aaditya, you already know this i guess. Well Happy exploring the page. </p>
-    
-    
-
-  </section>
-
-
-  <!--
-          - service
-        -->
-
-  <section class="service">
-
-    <h3 class="h3 service-title">What i'm doing</h3>
-
-    <ul class="service-list">
-      
-
-      <li class="service-item">
-
-        <div class="service-icon-box">
-          <img src="./config/assets/icons/laptop-code.svg" alt="design icon" width="30" height="30">
-        </div>
-
-        <div class="service-content-box">
-          <h4 class="h4 service-item-title">FullStack Development</h4>
-
-          <p class="service-item-text">
-            I have a strong foundation in web development and I am passionate about creating user-friendly and scalable web applications.
-
-          </p>
-        </div>
-
-      </li>
-
-      
-
-      <li class="service-item">
-
-        <div class="service-icon-box">
-          <img src="./config/assets/icons/compass.svg" alt="design icon" width="30" height="30">
-        </div>
-
-        <div class="service-content-box">
-          <h4 class="h4 service-item-title">Research</h4>
-
-          <p class="service-item-text">
-            I work in SERC, IIIT Hyderabad as a MS by Research Student. I work in the domain of HCI at the intersection of Personality Computing and VR technologies.
-
-          </p>
-        </div>
-
-      </li>
-
-      
-
-      <li class="service-item">
-
-        <div class="service-icon-box">
-          <img src="./config/assets/icons/mobile.svg" alt="design icon" width="30" height="30">
-        </div>
-
-        <div class="service-content-box">
-          <h4 class="h4 service-item-title">System Design</h4>
-
-          <p class="service-item-text">
-            I like to understand systems and like to design systems that go beyond what it is today.
-
-          </p>
-        </div>
-
-      </li>
-
-      
-
-      <li class="service-item">
-
-        <div class="service-icon-box">
-          <img src="./config/assets/icons/vr.png" alt="design icon" width="30" height="30">
-        </div>
-
-        <div class="service-content-box">
-          <h4 class="h4 service-item-title">VR and Gamification</h4>
-
-          <p class="service-item-text">
-            I like to understand how Gamification and VR can be used in the applied domains of psychology, game design and other applications.
-
-          </p>
-        </div>
-
-      </li>
-
-      
-
-    </ul>
-
-  </section>
-
-
-  <!--
-          - testimonials
-        -->
-  
-  <section class="testimonials">
-
-    <h3 class="h3 testimonials-title">Soft Skills</h3>
-
-    <ul class="testimonials-list has-scrollbar">
-      
-
-      <li class="testimonials-item">
-        <div class="content-card" data-testimonials-item>
-
-          <figure class="testimonials-avatar-box">
-            <img src="./config/assets/icons/gear.svg" alt="Problem Solving" width="60" data-testimonials-avatar>
-          </figure>
-
-          <h4 class="h4 testimonials-item-title" data-testimonials-title>Problem Solving</h4>
-
-          <div class="testimonials-text" data-testimonials-text>
-            <p>
-              I am creative and efficient in identifying and solving technical problems or bugs.
-            </p>
-          </div>
-
-        </div>
-      </li>
-
-      
-
-      <li class="testimonials-item">
-        <div class="content-card" data-testimonials-item>
-
-          <figure class="testimonials-avatar-box">
-            <img src="./config/assets/icons/comment.svg" alt="Effective Communication" width="60" data-testimonials-avatar>
-          </figure>
-
-          <h4 class="h4 testimonials-item-title" data-testimonials-title>Effective Communication</h4>
-
-          <div class="testimonials-text" data-testimonials-text>
-            <p>
-              I have the skill to convey ideas clearly and concisely, both technically and non-technically.
-            </p>
-          </div>
-
-        </div>
-      </li>
-
-      
-
-      <li class="testimonials-item">
-        <div class="content-card" data-testimonials-item>
-
-          <figure class="testimonials-avatar-box">
-            <img src="./config/assets/icons/bolt.svg" alt="Fast Learner" width="60" data-testimonials-avatar>
-          </figure>
-
-          <h4 class="h4 testimonials-item-title" data-testimonials-title>Fast Learner</h4>
-
-          <div class="testimonials-text" data-testimonials-text>
-            <p>
-              I have the ability to quickly acquire new knowledge and adapt to changing technological environments.
-            </p>
-          </div>
-
-        </div>
-      </li>
-
-      
-
-      <li class="testimonials-item">
-        <div class="content-card" data-testimonials-item>
-
-          <figure class="testimonials-avatar-box">
-            <img src="./config/assets/icons/user.svg" alt="Teamwork" width="60" data-testimonials-avatar>
-          </figure>
-
-          <h4 class="h4 testimonials-item-title" data-testimonials-title>Teamwork</h4>
-
-          <div class="testimonials-text" data-testimonials-text>
-            <p>
-              I collaborate effectively in multidisciplinary projects and communicate clearly with team members.
-            </p>
-          </div>
-
-        </div>
-      </li>
-
-      
-
-      < </ul>
-
-  </section>
-
-
-
-  <!--
-          - testimonials modal
-        -->
-
-  <div class="modal-container" data-modal-container>
-
-    <div class="overlay" data-overlay></div>
-
-    <section class="testimonials-modal">
-
-      <button class="modal-close-btn" data-modal-close-btn>
-        <ion-icon name="close-outline"></ion-icon>
-      </button>
-
-      <div class="modal-img-wrapper">
-        <figure class="modal-avatar-box">
-          <img src="./src/images/icon-photo.svg" alt="Aaditya Vardhan Narain" width="80" data-modal-img>
-        </figure>
-
-        <img src="./src/images/icon-quote.svg" alt="quote icon">
-      </div>
-
-      <div class="modal-content">
-
-        <h4 class="h3 modal-title" data-modal-title>Aaditya Vardhan Narain</h4>
-
-        
-
-        <div data-modal-text>
-          <p>
-            
-          </p>
-        </div>
-
-      </div>
-
-    </section>
+</section>
+<section class="section" id="projects" data-mobile="open">
+  <div class="section-head">
+    <h2>Selected projects</h2>
+<a class="section-more" href="projects.html">All 19 projects →</a>    <button type="button" class="section-toggle" aria-expanded="true" aria-label="Show or hide Selected projects"><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+  </div>
+  <div class="section-body">
+    <div class="card-grid card-grid-wide featured-grid">
+  <a class="card" href="https://sports.iiit.ac.in">  <p class="eyebrow">Software Engineering</p>
+  <p class="card-title">Sports Council Website</p>
+<p class="card-text">Made a complete SDLC project that is being used by 1500 users</p></a>
+  <a class="card" href="https://github.com/AadityaNarain2003/BRED_Unity">  <p class="eyebrow">VR</p>
+  <p class="card-title">Method of Locomotion impacts Spatial Learning in VR</p>
+<p class="card-text">Did a research experiment where we correlated Locomotion and spatial Learning in VR.</p></a>
+  <a class="card" href="https://github.com/AadityaNarain2003/AadityaNarain2003.github.io/blob/main/about/config/assets/docs/99_Cross_Lingual_Code_Embeddin.pdf">  <p class="eyebrow">AI</p>
+  <p class="card-title">Cross Lingual Code Embeddings: An Empirical Study of Dialects, Complexity, and Correctness</p>
+<p class="card-text">Conducted a large-scale study of 7 code embedding models using 6,600+ code snippets across 19 programming languages, revealing implications for code retrieval and RAG systems.</p></a>
+  <a class="card" href="https://github.com/AadityaNarain2003/AadityaNarain2003.github.io/blob/main/about/config/assets/docs/MLNS_Project-1.pdf">  <p class="eyebrow">AI</p>
+  <p class="card-title">Let It Cook: A Comparative Study of Chemical Encoders for Synthesis Prediction</p>
+<p class="card-text">Integrated pre-trained chemical language models into a molecular synthesis framework, improving reconstruction performance over the SynFormer baseline on large-scale molecule generation.</p></a>
+  <a class="card" href="https://github.com/AadityaNarain2003/Legends-of-Stonks">  <p class="eyebrow">Software Engineering</p>
+  <p class="card-title">Legends Of Stonks</p>
+<p class="card-text">A prototype implementation of a Stock Market Simulation Webapp where the complete SDLC lifecycle with Requirements, Stakeholder Analysis, ADRs, UML, Architectural Tactics, an SOA application prototype was developed.</p></a>
+  <a class="card" href="https://github.com/AadityaNarain2003/Network-File-System">  <p class="eyebrow">Software Engineering</p>
+  <p class="card-title">Network File System</p>
+<p class="card-text">Created a Network file System</p></a>
+</div>
+<a class="more-link mobile-only" href="projects.html">All 19 projects →</a>
 
   </div>
-  
-
-  <!--
-          - clients
-        -->
-  
-  <section class="clients">
-
-    <h3 class="h3 clients-title">Tech Experience</h3>
-
-    <ul class="clients-list has-scrollbar">
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/java.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/unity.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/python.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/c.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/javascript.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/git.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/html.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/css.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/mysql.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/mongodb.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/linux.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/docker.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/nginx.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/react.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/nodejs.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/postman.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/flask.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/nextjs.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/sqlite.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-      <li class="clients-item">
-        <a href="#">
-          <img src="./config/assets/icons/csharp.svg" alt="client logo" width="50" height="50">
-        </a>
-      </li>
-
-      
-
-    </ul>
-
-  </section>
-  
-
-</article>
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <!-- resume.jinja -->
-<article class="resume" data-page="resume">
-
-  <header>
-    <h2 class="h2 article-title">Resume <a href="./config/assets/docs/portfolio.pdf" style="text-decoration:none;font-size: 15px;" target="_blank" download>(Download)</a></h2>
-  </header>
-
-  <section class="timeline">
-
-    <div class="title-wrapper">
-      <div class="icon-box">
-        <ion-icon name="book-outline"></ion-icon>
-      </div>
-
-      <h3 class="h3">Education</h3>
-    </div>
-
-    <ol class="timeline-list">
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">International Institute of Information Technology, Hyderabad</h4>
-
-        <span>2022 - Present</span>
-
-        <p class="timeline-text">
-          B.Tech and M.S. by Research in Computer Science & Engineering - 8.15 CGPA (current)
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">D.P.S. RKPuram, New Delhi</h4>
-
-        <span>2019 - 2021</span>
-
-        <p class="timeline-text">
-          CBSE Class 12th - 96%
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Wynberg-Allen School, Mussoorie</h4>
-
-        <span>2012 - 2018</span>
-
-        <p class="timeline-text">
-          ICSE Class 10th - 94.8%
-        </p>
-
-      </li>
-
-      
-
-    </ol>
-
-  </section>
-
-  <section class="timeline">
-
-    <div class="title-wrapper">
-      <div class="icon-box">
-        <ion-icon name="book-outline"></ion-icon>
-      </div>
-
-      <h3 class="h3">Experience</h3>
-    </div>
-
-    <ol class="timeline-list">
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Undergraduate Researcher (SERC lab, IIITH)</h4>
-
-        <span>April 2024 - Present</span>
-
-        <p class="timeline-text">
-          Conducting research under Dr. Raman Saxena focusing on human-centered design and design thinking methodologies. Focusing on Personality Computing and Affective Computing and how it can be detected and applied in VR
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">SWE Intern ( Google India )</h4>
-
-        <span>May 2026 - July 2026</span>
-
-        <p class="timeline-text">
-          Worked with Spatial Model at Google Cloud AI2 division
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Project Lead ( Sports Council Website )</h4>
-
-        <span>August 2024 – August 2025</span>
-
-        <p class="timeline-text">
-          Initiated, Designed, Developed and Maintain the Website for Sports Council IIIT-Hyderabad, while leading 2 developers on the same. The Website achieved over 1500 users.
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Tech Team Member ( Research Day Website)</h4>
-
-        <span>January 2025 - March 2025</span>
-
-        <p class="timeline-text">
-          Worked alongside a team of 4 to develop the Research Day Website with next.js and fastAPI.
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Teaching Assistant ( Design and Analysis of Software Systems )</h4>
-
-        <span>January 2026 - April 2026</span>
-
-        <p class="timeline-text">
-          Helping the course instuctor teach 200+ students basics of Software Engineering
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Teaching Assistant ( Software System Development )</h4>
-
-        <span>August 2025 - November 2025</span>
-
-        <p class="timeline-text">
-          Helping the course instuctor teach 175 M.tech students MERN and fastAPI
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Teaching Assistant ( Introduction to Software System )</h4>
-
-        <span>January 2025 - April 2025</span>
-
-        <p class="timeline-text">
-          Helped the course instuctor teach over 250 students the basics of Software Systems that included Git ,Bash ,Python, Mongo, SQL, FastAPI and other similar softwares . Helped design lab assessment and exam questions
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Teaching Assistant ( Computer Programming )</h4>
-
-        <span>August 2024 - November 2024</span>
-
-        <p class="timeline-text">
-          Helped the course instuctor teach over 350 students the basics of C Programming. Helped design lab assessment questions
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Software Intern (VILS AI)</h4>
-
-        <span>January 2024 - April 2024</span>
-
-        <p class="timeline-text">
-          Worked on a web development task where using FastApi, React, Alembic, MySQL and Mongo, I was required to build a complete system. Engaged in continuous meetings with clients, honing my ability to interact effectively, gather valuable feedback, and understand the project process flow comprehensively
-        </p>
-
-      </li>
-
-      
-
-    </ol>
-
-  </section>
-
-  <section class="timeline">
-
-    <div class="title-wrapper">
-      <div class="icon-box">
-        <ion-icon name="book-outline"></ion-icon>
-      </div>
-
-      <h3 class="h3">Research</h3>
-    </div>
-
-    <ol class="timeline-list">
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Inferring Openness to Experience from Behavioral Signals in a Virtual Reality Art Gallery</h4>
-
-        <span>ICMI 2026</span>
-
-        <a href="./config/assets/docs/ICMI_Camera_Ready.pdf" style="text-decoration:none;font-size: 15px;" target="_blank" download>(Link)</a></h2>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">The POMS effect</h4>
-
-        <span>ICVR 2025</span>
-
-        <a href="./config/assets/docs/POMS_Camera_Ready.pdf" style="text-decoration:none;font-size: 15px;" target="_blank" download>(Link)</a></h2>
-
-      </li>
-
-      
-
-    </ol>
-
-  </section>
-
-  <section class="timeline">
-
-    <div class="title-wrapper">
-      <div class="icon-box">
-        <ion-icon name="book-outline"></ion-icon>
-      </div>
-
-      <h3 class="h3">Extra-Curricular</h3>
-    </div>
-
-    <ol class="timeline-list">
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Sports Deputy Secretary</h4>
-
-        <span>August 2024 - August 2025</span>
-
-        <p class="timeline-text">
-          Coordinated and Lead a team of 29 members which hosted 6 events around the campus. Hosted 2 events with more than 900 participants. Developed a website for the team. Designed the new logo for the team and lead the social media team.
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Member and Coordinator ASEC ( Sports Club )</h4>
-
-        <span>August 2022 - August 2024</span>
-
-        <p class="timeline-text">
-          Hosted over 30 events in a spam of 2 years. Lead the team for the second year.
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Member and Coordinator TVRQC ( Quizzing Club )</h4>
-
-        <span>August 2022 - August 2024</span>
-
-        <p class="timeline-text">
-          Hosted over 30 events in a spam of 2 years. Lead the team for the second year.
-        </p>
-
-      </li>
-
-      
-
-    </ol>
-
-  </section>
-
-   
-   <section class="timeline">
-
-    <div class="title-wrapper">
-      <div class="icon-box">
-        <ion-icon name="trophy-outline"></ion-icon>
-      </div>
-
-      <h3 class="h3">Achievements</h3>
-    </div>
-
-    <ol class="timeline-list">
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Megathon Winner 2025</h4>
-
-        <span>October 2025</span>
-
-        <p class="timeline-text">
-          Created a system to convert research papers into engaging formats
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">IIIT Run 2026</h4>
-
-        <span>Feburary 2026</span>
-
-        <p class="timeline-text">
-          5k Marathon 3rd Place
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">IIIT Run 2025</h4>
-
-        <span>Feburary 2025</span>
-
-        <p class="timeline-text">
-          5k Marathon 3rd Place
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Megathon Finalist 2023</h4>
-
-        <span>October 2023</span>
-
-        <p class="timeline-text">
-          Finalist in Megathon 2023 where we were amongst the top 6 teams.
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">IIT- Madras ( Foundational Level in Programming and Data Science)</h4>
-
-        <span>August 2022</span>
-
-        <p class="timeline-text">
-          Received a certicate from IIT- Madras on Foundational Level in Porgramming and Data Science.
-        </p>
-
-      </li>
-
-      
-
-      <li class="timeline-item">
-
-        <h4 class="h4 timeline-item-title">Silver Batch ( IAYP )</h4>
-
-        <span>March 2019</span>
-
-        <p class="timeline-text">
-          Received a Batch for doing social work around Mussoorie
-        </p>
-
-      </li>
-
-      
-
-    </ol>
-
-  </section>
-  
-
-  <!-- My Skills -->
-
-  
-  <section class="skill">
-
-    <h3 class="h3 skills-title">Courses</h3>
-
-    <ul class="skills-list content-card courses" style="padding-bottom: 0;">
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Discrete Structures</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Real Analysis</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Linear Algebra</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Probability and Statistics</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Computer Programming</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Digital Systems and Microcontrollers</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Introduction to IoT</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Computer Systems Organization</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Data Structures and Algorithms</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Introduction to Software Systems</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Operating Systems and Networks</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Software Programming for Performance</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Computer Graphics</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Design and Analysis of Software Systems</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Software Engineering</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Distributed Systems</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Topics in Software Engineering</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Distributed Systems</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Machine, Data and Learning</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Introduction to NLP</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Advanced NLP</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Statistical Methods in AI</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Machine Learning for Natural Sciences</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Data and Applications</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Algorithm Analysis & Design</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Automata Theory</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Introduction to Algorithms Engineering</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Embedded Systems Workshop</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Science I</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Science II</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Intro to Human Sciences</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Introduction to Philosophy</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Sociology of Platform Economies</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Social Science Perspective in HCI</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Design Thinking - Research to Define</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Design Thinking - Idea to Evaluate</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">User Interaction and Usability of Digital Products</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Social Science Perspectives of HCI</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Behavioral Research: Experimental Design</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">Behavioral Research: Statistical Methods</h5>
-        </div>
-      </li>
-
-      
-
-      <li class="skills-item" style="width: calc(50% - 35px)">
-        <div class="title-wrapper">
-          <h5 class="h5">UG-Independent Study( Game Design and Development )</h5>
-        </div>
-      </li>
-
-      
-
-    </ul>
-
-  </section>
-  
-
-    <!-- Languages -->
-  
-  <section class="skill">
-
-    <h3 class="h3 skills-title">Languages</h3>
-
-    <ul class="skills-list content-card">
-
-      
-
-      <li class="skills-item">
-        <div class="title-wrapper">
-          <h5 class="h5">English</h5>
-          
-          <data value="100">100%</data>
-          
-        </div>
-        
-        <div class="skill-progress-bg">
-          <div class="skill-progress-fill" style="width: 100%;"></div>
-        </div>
-        
-      </li>
-
-      
-
-      <li class="skills-item">
-        <div class="title-wrapper">
-          <h5 class="h5">Hindi</h5>
-          
-          <data value="100">100%</data>
-          
-        </div>
-        
-        <div class="skill-progress-bg">
-          <div class="skill-progress-fill" style="width: 100%;"></div>
-        </div>
-        
-      </li>
-
-      
-
-    </ul>
-
-  </section>
-  <br>
-  
-
-</article>
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <!-- portfolio.jinja -->
-<article class="portfolio" data-page="projects">
-
-  <header>
-    <h2 class="h2 article-title">Projects</h2>
-  </header>
-
-  <section class="projects">
-
-    <ul class="filter-list">
-
-      <li class="filter-item">
-        <button class="active" data-filter-btn>All</button>
-      </li>
-
-      
-      <li class="filter-item">
-        <button data-filter-btn>Humanities</button>
-      </li>
-      
-      <li class="filter-item">
-        <button data-filter-btn>AI</button>
-      </li>
-      
-      <li class="filter-item">
-        <button data-filter-btn>VR</button>
-      </li>
-      
-      <li class="filter-item">
-        <button data-filter-btn>Software Engineering</button>
-      </li>
-      
-      <li class="filter-item">
-        <button data-filter-btn>UI/UX</button>
-      </li>
-      
-      <li class="filter-item">
-        <button data-filter-btn>Others</button>
-      </li>
-      
-
-    </ul>
-
-    <div class="filter-select-box">
-
-      <button class="filter-select" data-select>
-
-        <div class="select-value" data-selecct-value>Select category</div>
-
-        <div class="select-icon">
-          <ion-icon name="chevron-down"></ion-icon>
-        </div>
-
-      </button>
-
-      <ul class="select-list">
-
-        <li class="select-item">
-          <button data-select-item>All</button>
-        </li>
-
-        
-        <li class="select-item">
-          <button data-select-item>Humanities</button>
-        </li>
-        
-        <li class="select-item">
-          <button data-select-item>AI</button>
-        </li>
-        
-        <li class="select-item">
-          <button data-select-item>VR</button>
-        </li>
-        
-        <li class="select-item">
-          <button data-select-item>Software Engineering</button>
-        </li>
-        
-        <li class="select-item">
-          <button data-select-item>UI/UX</button>
-        </li>
-        
-        <li class="select-item">
-          <button data-select-item>Others</button>
-        </li>
-        
-
-      </ul>
-
-    </div>
-
-    <ul class="project-list">
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="humanities">
-        <a href="https://github.com/AadityaNarain2003/App-Store-Remake" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/appstore.png" alt="Remaking the Apple App Store" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Remaking the Apple App Store</h3>
-
-          <p class="project-category">Humanities</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="https://github.com/AadityaNarain2003/Legends-of-Stonks" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/stocks.png" alt="Legends Of Stonks" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Legends Of Stonks</h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="ai">
-        <a href="https://github.com/AadityaNarain2003/SMAI-Project-Image-to-Location" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/location.jpg" alt="Image to Location" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Image to Location</h3>
-
-          <p class="project-category">AI</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="ui/ux">
-        <a href="https://coin-wise-learn-grow.vercel.app" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/finance.png" alt="Gamified App for Financial Illiterate" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Gamified App for Financial Illiterate</h3>
-
-          <p class="project-category">UI/UX</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="ai">
-        <a href="https://github.com/AadityaNarain2003/ANLP-Project" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/tinystories.jpg" alt="TinyStories" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">TinyStories</h3>
-
-          <p class="project-category">AI</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="vr">
-        <a href="https://github.com/AadityaNarain2003/BRED_Unity" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/VR-Locomotion.jpg" alt="Method of Locomotion impacts Spatial Learning in VR" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Method of Locomotion impacts Spatial Learning in VR</h3>
-
-          <p class="project-category">VR</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="vr">
-        <a href="https://github.com/AadityaNarain2003/Game_Design_Dev_Project" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/game.jpg" alt="Space Game" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Space Game</h3>
-
-          <p class="project-category">VR</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="ui/ux">
-        <a href="https://github.com/AadityaNarain2003/Design-Thinking" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/designthinking.png" alt="Design Thinking" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Design Thinking</h3>
-
-          <p class="project-category">UI/UX</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="https://sports.iiit.ac.in" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/sportscouncil.jpeg" alt="Sports Council Website" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Sports Council Website</h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="https://github.com/AadityaNarain2003/Network-File-System" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/network.svg" alt="Network File System" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Network File System</h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="https://github.com/AadityaNarain2003/C-Shell" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/bash.svg" alt="C Shell" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">C Shell</h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="others">
-        <a href="" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/engine.svg" alt="Rendering Engine" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Rendering Engine</h3>
-
-          <p class="project-category">Others</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/vils.png" alt="VILS AI Hiring Manager" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">VILS AI Hiring Manager</h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="https://github.com/AadityaNarain2003/RSS-Reader" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/rss.png" alt="RSS Reader " loading="lazy">
-          </figure>
-
-          <h3 class="project-title">RSS Reader </h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="./config/assets/projects/waves.jpeg" alt="Waves ( Music App )" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Waves ( Music App )</h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="" alt="Chapster" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Chapster</h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="software engineering">
-        <a href="https://github.com/AadityaNarain2003/AadityaNarain2003.github.io/blob/main/about/config/assets/docs/TSE_Documentation.pdf" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="" alt="Human Centered RE for AI" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Human Centered RE for AI</h3>
-
-          <p class="project-category">Software Engineering</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="ai">
-        <a href="https://github.com/AadityaNarain2003/AadityaNarain2003.github.io/blob/main/about/config/assets/docs/99_Cross_Lingual_Code_Embeddin.pdf" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="" alt="Cross Lingual Code Embeddings: An Empirical Study of Dialects, Complexity, and Correctness" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Cross Lingual Code Embeddings: An Empirical Study of Dialects, Complexity, and Correctness</h3>
-
-          <p class="project-category">AI</p>
-
-        </a>
-      </li>
-
-      
-
-      <li class="project-item  active" data-filter-item data-category="ai">
-        <a href="https://github.com/AadityaNarain2003/AadityaNarain2003.github.io/blob/main/about/config/assets/docs/MLNS_Project-1.pdf" target="_blank">
-
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-
-            <img src="" alt="Let It Cook: A Comparative Study of Chemical Encoders for Synthesis Prediction" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">Let It Cook: A Comparative Study of Chemical Encoders for Synthesis Prediction</h3>
-
-          <p class="project-category">AI</p>
-
-        </a>
-      </li>
-
-      
-
-    </ul>
-
-  </section>
-
-</article>
-
-
-    </div>
-
-  </main>
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./src/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+</section>
+<section class="section" id="early-life" data-mobile="closed">
+  <div class="section-head">
+    <h2>Early life</h2>
+    <button type="button" class="section-toggle" aria-expanded="true" aria-label="Show or hide Early life"><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+  </div>
+  <div class="section-body">
+    <div class="prose prose-sm"><p>I spent 6 years at Wynberg-Allen School in Mussoorie (2012–2018), a boarding school in the Himalayan foothills, finishing my ICSE Class 10 with 94.8%. In March 2019 I earned a Silver badge in the International Award for Young People for social work around Mussoorie. I was also part of the school's cricket team and quizzing team.</p>
+<p>I moved to New Delhi for my last two years of school at Delhi Public School, R.K. Puram (2019–2021), finishing CBSE Class 12 with 96%, and joined IIIT Hyderabad in 2022. The same year I earned a foundational-level certificate in Programming and Data Science from IIT Madras.</p></div>
+  </div>
+</section><section class="section" id="co-curricular-life" data-mobile="closed">
+  <div class="section-head">
+    <h2>Co-curricular life</h2>
+    <button type="button" class="section-toggle" aria-expanded="true" aria-label="Show or hide Co-curricular life"><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+  </div>
+  <div class="section-body">
+    <div class="prose prose-sm"><p>Outside the classroom, much of my time at IIIT Hyderabad has gone into sport. I joined ASEC, the sports club, in 2022 and became a coordinator, and the club hosted more than 30 events over two years. From August 2024 to August 2025 I served as Sports Deputy Secretary, coordinating a team of 29 that ran six campus events, two of them with more than 900 participants. In this role I also designed the council's new logo, led its social media team, and built the <a href="https://sports-council.iiit.ac.in">Sports Council website</a>.</p>
+<p>Over the same two years I was a member and coordinator of TVRQC, the quizzing club, which also ran more than 30 events.</p>
+<p>I run too!!! I came third in the 5 km at the IIIT Run in both 2025 and 2026. At hackathons, my team made the final six at Megathon 2023 and won Megathon 2025.</p></div>
+  </div>
+</section>
+<section class="section" id="notebook" data-mobile="open">
+  <div class="section-head">
+    <h2>From the notebook</h2>
+<a class="section-more" href="notebook/index.html">Open the notebook →</a>    <button type="button" class="section-toggle" aria-expanded="true" aria-label="Show or hide From the notebook"><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+  </div>
+  <div class="section-body">
+    <div class="two-col">
+  <div>
+    <p class="list-head">Notes <span>— evergreen, revised over time</span></p>
+    <ul class="note-list"><li class="note-row muted">No notes yet.</li></ul>
+  </div>
+  <div>
+    <p class="list-head">Essays <span>— finished, long-form</span></p>
+    <ul class="note-list"><li class="note-row">
+  <a class="wikilink" href="notebook/f-around-and-find-out.html" data-slug="f-around-and-find-out">F*** Around and Find Out</a>
+  <span class="note-date">5 December 2026</span>
+</li></ul>
+  </div>
+</div>
+
+  </div>
+</section>
+      <footer class="page-footer">
+        <span>This page was last edited on 5 December 2026.</span>
+        <span>
+<a href="https://github.com/AadityaNarain2003/AadityaNarain2003.github.io/commits/main/about/content/home.md">View history</a> · <a href="https://github.com/AadityaNarain2003/AadityaNarain2003.github.io">Source</a> ·           <a href="mailto:aaditya.narain.avna@gmail.com">Contact</a>
+        </span>
+      </footer>
+    </main>
+  </div>
+
+  <script type="application/json" id="site-data">{"search": [{"t": "Main page", "k": "Page", "u": "index.html"}, {"t": "Resume", "k": "Page", "u": "resume.html"}, {"t": "Research", "k": "Page", "u": "research.html"}, {"t": "Projects", "k": "Page", "u": "projects.html"}, {"t": "Notebook", "k": "Page", "u": "notebook/index.html"}, {"t": "F*** Around and Find Out", "k": "Essay", "u": "notebook/f-around-and-find-out.html"}, {"t": "Inferring Openness to Experience from Behavioral Signals in a Virtual Reality Art Gallery", "k": "Paper", "u": "research.html#inferring-openness-to-experience-from-behavioral-signals-in-a-virtual-reality-art-gallery"}, {"t": "The POMS effect", "k": "Paper", "u": "research.html#the-poms-effect"}, {"t": "Remaking the Apple App Store", "k": "Project", "u": "projects.html#remaking-the-apple-app-store"}, {"t": "Legends Of Stonks", "k": "Project", "u": "projects.html#legends-of-stonks"}, {"t": "Image to Location", "k": "Project", "u": "projects.html#image-to-location"}, {"t": "Gamified App for Financial Illiterate", "k": "Project", "u": "projects.html#gamified-app-for-financial-illiterate"}, {"t": "TinyStories", "k": "Project", "u": "projects.html#tinystories"}, {"t": "Method of Locomotion impacts Spatial Learning in VR", "k": "Project", "u": "projects.html#method-of-locomotion-impacts-spatial-learning-in-vr"}, {"t": "Space Game", "k": "Project", "u": "projects.html#space-game"}, {"t": "Design Thinking", "k": "Project", "u": "projects.html#design-thinking"}, {"t": "Sports Council Website", "k": "Project", "u": "projects.html#sports-council-website"}, {"t": "Network File System", "k": "Project", "u": "projects.html#network-file-system"}, {"t": "C Shell", "k": "Project", "u": "projects.html#c-shell"}, {"t": "Rendering Engine", "k": "Project", "u": "projects.html#rendering-engine"}, {"t": "VILS AI Hiring Manager", "k": "Project", "u": "projects.html#vils-ai-hiring-manager"}, {"t": "RSS Reader", "k": "Project", "u": "projects.html#rss-reader"}, {"t": "Waves ( Music App )", "k": "Project", "u": "projects.html#waves-music-app"}, {"t": "Chapster", "k": "Project", "u": "projects.html#chapster"}, {"t": "Human Centered RE for AI", "k": "Project", "u": "projects.html#human-centered-re-for-ai"}, {"t": "Cross Lingual Code Embeddings: An Empirical Study of Dialects, Complexity, and Correctness", "k": "Project", "u": "projects.html#cross-lingual-code-embeddings-an-empirical-study-of-dialects-complexity-and-correctness"}, {"t": "Let It Cook: A Comparative Study of Chemical Encoders for Synthesis Prediction", "k": "Project", "u": "projects.html#let-it-cook-a-comparative-study-of-chemical-encoders-for-synthesis-prediction"}, {"t": "Undergraduate Researcher (SERC lab, IIITH)", "k": "Resume", "u": "resume.html#undergraduate-researcher-serc-lab-iiith"}, {"t": "SWE Intern ( Google India )", "k": "Resume", "u": "resume.html#swe-intern-google-india"}, {"t": "Tech Team Member ( Research Day Website)", "k": "Resume", "u": "resume.html#tech-team-member-research-day-website"}, {"t": "Project Lead ( Sports Council Website )", "k": "Resume", "u": "resume.html#project-lead-sports-council-website"}, {"t": "Software Intern (VILS AI)", "k": "Resume", "u": "resume.html#software-intern-vils-ai"}, {"t": "Teaching Assistant ( Design and Analysis of Software Systems )", "k": "Resume", "u": "resume.html#ta-design-and-analysis-of-software-systems"}, {"t": "Teaching Assistant ( Software System Development )", "k": "Resume", "u": "resume.html#ta-software-system-development"}, {"t": "Teaching Assistant ( Introduction to Software System )", "k": "Resume", "u": "resume.html#ta-introduction-to-software-system"}, {"t": "Teaching Assistant ( Computer Programming )", "k": "Resume", "u": "resume.html#ta-computer-programming"}], "previews": {"f-around-and-find-out": {"t": "F*** Around and Find Out", "k": "essay", "s": "", "d": "Even though the above-mentioned title is essentially a slur, often used as a warning, I find myself rather motivated by it. Why? Well, you will find out soon enough.", "u": "notebook/f-around-and-find-out.html"}}, "pages": ["notebook/f-around-and-find-out.html"]}</script>
+  <script src="src/js/site.js" defer></script>
 </body>
-
 </html>

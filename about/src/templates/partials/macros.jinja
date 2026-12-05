@@ -1,0 +1,87 @@
+{% macro icon(name) -%}
+{% if name == "search" -%}
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+{%- elif name == "menu" -%}
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+{%- elif name == "close" -%}
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+{%- elif name == "chevron" -%}
+<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+{%- endif %}
+{%- endmacro %}
+
+{% macro search_box(id) -%}
+<div class="search" data-search>
+  <label class="search-box" for="{{ id }}">
+    {{ icon("search") }}
+    <span class="sr-only">Search the site</span>
+    <input id="{{ id }}" type="search" placeholder="Search notes, projects, papers" autocomplete="off">
+  </label>
+  <ul class="search-results" hidden></ul>
+</div>
+{%- endmacro %}
+
+{# A page section. On phones its heading becomes a toggle (data-mobile = open|closed). #}
+{% macro section(id, title, mobile="open", more_href=None, more_label=None) -%}
+<section class="section" id="{{ id }}" data-mobile="{{ mobile }}">
+  <div class="section-head">
+    <h2>{{ title }}</h2>
+    {% if more_href %}<a class="section-more" href="{{ more_href }}">{{ more_label }} →</a>{% endif %}
+    <button type="button" class="section-toggle" aria-expanded="true" aria-label="Show or hide {{ title }}">{{ icon("chevron") }}</button>
+  </div>
+  <div class="section-body">
+    {{ caller() }}
+  </div>
+</section>
+{%- endmacro %}
+
+{% macro card(label, title, text, href=None, id=None, extra="") -%}
+{% if href %}<a class="card" href="{{ href }}"{% if id %} id="{{ id }}"{% endif %}{{ extra }}>{% else %}<div class="card"{% if id %} id="{{ id }}"{% endif %}{{ extra }}>{% endif %}
+  <p class="eyebrow">{{ label }}</p>
+  <p class="card-title">{{ title }}</p>
+  {% if text %}<p class="card-text">{{ text }}</p>{% endif %}
+{% if href %}</a>{% else %}</div>{% endif %}
+{%- endmacro %}
+
+{% macro paper_list(research, root) -%}
+<ol class="refs-list">
+  {% for r in research %}
+  <li id="{{ r.id }}">
+    <span class="ref-num">[{{ loop.index }}]</span>
+    <div>
+      <p class="ref-title">{{ r.title }}</p>
+      <p class="ref-meta">
+        <span class="chip">{{ r.venue }}</span>
+        {% if r.pdf %}<a href="{{ r.pdf | asset(root) }}">PDF</a>{% endif %}
+        {% if r.summary %} · <a href="{{ root }}{{ r.summary }}">Plain-language summary</a>{% endif %}
+      </p>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+{%- endmacro %}
+
+{% macro note_row(p, root, show="status") -%}
+<li class="note-row">
+  <a class="wikilink" href="{{ root }}{{ p.url }}" data-slug="{{ p.slug }}">{{ p.title }}</a>
+  {% if show == "status" %}
+  <span class="status status-{{ p.status }}">● {{ p.status }}</span>
+  {% else %}
+  <span class="note-date">{{ p.date | longdate }}</span>
+  {% endif %}
+</li>
+{%- endmacro %}
+
+{% macro entry_list(entries, title_key="title") -%}
+<ol class="entries">
+  {% for e in entries %}
+  <li class="entry" id="{{ e.id }}">
+    <div class="entry-when">{{ e.when }}</div>
+    <div>
+      <p class="entry-title">{{ e[title_key] }}</p>
+      {% if e.text %}<p class="entry-text">{{ e.text }}</p>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+{%- endmacro %}

@@ -1,0 +1,25 @@
+{% extends "base.jinja" %}
+{% import "partials/macros.jinja" as m %}
+
+{% block title %}Projects | {{ about.name }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Projects</h1>
+<p class="page-subtitle">{{ projects | length }} projects across research, systems and design</p>
+
+<div class="filters" role="group" aria-label="Filter by category">
+  <button type="button" data-filter="all" aria-pressed="true">All</button>
+  {% for c in categories %}<button type="button" data-filter="{{ c.slug }}" aria-pressed="false">{{ c.label }}</button>{% endfor %}
+</div>
+
+<div class="card-grid card-grid-wide project-grid">
+  {% for p in projects %}
+  {% if p.href %}<a class="card project-card" id="{{ p.id }}" href="{{ p.href | asset(root) }}" data-category="{{ p.cat_slug }}">{% else %}<div class="card project-card" id="{{ p.id }}" data-category="{{ p.cat_slug }}">{% endif %}
+    {% if p.image %}<img class="project-thumb" src="{{ p.image | asset(root) }}" alt="" loading="lazy">{% endif %}
+    <p class="eyebrow">{{ p.category }}</p>
+    <p class="card-title">{{ p.title }}</p>
+    {% if p.text %}<p class="card-text">{{ p.text }}</p>{% endif %}
+  {% if p.href %}</a>{% else %}</div>{% endif %}
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.jinja" %}
+{% import "partials/macros.jinja" as m %}
+
+{% block title %}Topics | {{ about.name }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">All topics</h1>
+<p class="page-subtitle">Every note and essay, grouped by what it is about</p>
+
+{% for topic, pages in topics %}
+{% call m.section("topic-" ~ (topic | lower | replace(" ", "-")), topic) %}
+<ul class="note-list">
+  {% for p in pages %}{{ m.note_row(p, root, "status" if p.kind == "note" else "date") }}{% endfor %}
+</ul>
+{% endcall %}
+{% else %}
+<p class="muted">No topics yet. Add <code>topics = ["…"]</code> to a note's front matter.</p>
+{% endfor %}
+{% endblock %}

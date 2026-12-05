@@ -1,0 +1,80 @@
+{% extends "base.jinja" %}
+{% import "partials/macros.jinja" as m %}
+
+{% block title %}{{ about.name }} | {{ about.rol }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">{{ about.name }}</h1>
+<p class="page-subtitle">{{ home.tagline }}</p>
+
+<div class="lead">
+  <div class="lead-first prose">{{ home.lead_first }}</div>
+
+  <table class="infobox">
+    <caption>{{ about.name }}</caption>
+    <tbody>
+      <tr><td colspan="2" class="infobox-photo">
+        <img src="{{ about.avatar | asset(root) }}" alt="Portrait of {{ about.name }}">
+        {% if home.photo_caption %}<span class="infobox-caption">{{ home.photo_caption }}</span>{% endif %}
+      </td></tr>
+      {% for row in home.infobox %}
+      <tr><th scope="row">{{ row.label }}</th><td>{{ row.html }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <div class="lead-rest prose">
+    {{ home.lead_rest }}
+    <nav class="toc" aria-label="Contents">
+      <p class="toc-title">Contents</p>
+      <ol>
+        {% for id, title in home.toc %}<li><a href="#{{ id }}">{{ title }}</a></li>{% endfor %}
+      </ol>
+    </nav>
+  </div>
+</div>
+
+{% for s in home.before %}
+{% call m.section(s.id, s.title, s.mobile) %}<div class="prose prose-sm">{{ s.html }}</div>{% endcall %}
+{% endfor %}
+
+{% call m.section("now", "Currently") %}
+<div class="card-grid">
+  {% for c in home.currently %}{{ m.card(c.label, c.title, c.detail) }}{% endfor %}
+</div>
+{% endcall %}
+
+{% call m.section("research", "Research", "open", root ~ "research.html", "All research") %}
+{{ m.paper_list(research, root) }}
+{% endcall %}
+
+{% call m.section("projects", "Selected projects", "open", root ~ "projects.html", "All " ~ project_count ~ " projects") %}
+<div class="card-grid card-grid-wide featured-grid">
+  {% for p in featured %}
+  {{ m.card(p.category, p.title, p.text, p.href or (root ~ "projects.html#" ~ p.id)) }}
+  {% endfor %}
+</div>
+<a class="more-link mobile-only" href="{{ root }}projects.html">All {{ project_count }} projects →</a>
+{% endcall %}
+
+{% for s in home.after %}
+{% call m.section(s.id, s.title, s.mobile) %}<div class="prose prose-sm">{{ s.html }}</div>{% endcall %}
+{% endfor %}
+
+{% call m.section("notebook", "From the notebook", "open", root ~ "notebook/index.html", "Open the notebook") %}
+{% if notes or essays %}
+<div class="two-col">
+  <div>
+    <p class="list-head">Notes <span>— evergreen, revised over time</span></p>
+    <ul class="note-list">{% for p in notes %}{{ m.note_row(p, root) }}{% else %}<li class="note-row muted">No notes yet.</li>{% endfor %}</ul>
+  </div>
+  <div>
+    <p class="list-head">Essays <span>— finished, long-form</span></p>
+    <ul class="note-list">{% for p in essays %}{{ m.note_row(p, root, "date") }}{% else %}<li class="note-row muted">No essays yet.</li>{% endfor %}</ul>
+  </div>
+</div>
+{% else %}
+<p class="muted"></p>
+{% endif %}
+{% endcall %}
+{% endblock %}

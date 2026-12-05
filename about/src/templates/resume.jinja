@@ -1,0 +1,29 @@
+{% extends "base.jinja" %}
+{% import "partials/macros.jinja" as m %}
+
+{% block title %}Resume | {{ about.name }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Resume</h1>
+<p class="page-subtitle">Education, work, teaching and everything in between · <a href="{{ site.cv | asset(root) }}" download>Download PDF</a></p>
+
+{% call m.section("education", "Education") %}{{ m.entry_list(education) }}{% endcall %}
+{% call m.section("experience", "Experience") %}{{ m.entry_list(experience) }}{% endcall %}
+{% call m.section("teaching", "Teaching") %}{{ m.entry_list(teaching, "course") }}{% endcall %}
+{% call m.section("extra-curricular", "Extra-curricular", "closed") %}{{ m.entry_list(extra) }}{% endcall %}
+{% call m.section("achievements", "Achievements", "closed") %}{{ m.entry_list(achievements) }}{% endcall %}
+
+{% call m.section("skills", "Tools & languages", "closed") %}
+<dl class="facts">
+  <div><dt>Tools</dt><dd>{{ tools | join(" · ") }}</dd></div>
+  <div><dt>Languages</dt><dd>{% for l in languages %}{{ l.title }}{% if not loop.last %} · {% endif %}{% endfor %}</dd></div>
+</dl>
+{% endcall %}
+
+{% call m.section("courses", "Courses", "closed") %}
+<details class="courses">
+  <summary>Show all {{ courses | length }} courses</summary>
+  <ul class="course-list">{% for c in courses %}<li>{{ c }}</li>{% endfor %}</ul>
+</details>
+{% endcall %}
+{% endblock %}

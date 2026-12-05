@@ -1,0 +1,75 @@
+{% extends "base.jinja" %}
+{% import "partials/macros.jinja" as m %}
+
+{% block title %}{{ note.title }} | {{ about.name }}{% endblock %}
+{% block description %}{{ note.subtitle or note.summary }}{% endblock %}
+{% block og_type %}article{% endblock %}
+
+{% block content %}
+<div class="note-layout">
+  <article class="note">
+    <p class="crumbs"><a href="index.html">Notebook</a> › <a href="index.html#{{ 'essays' if note.kind == 'essay' else 'notes' }}">{{ 'Essays' if note.kind == 'essay' else 'Notes' }}</a>{% if note.topics %} › {{ note.topics[0] }}{% endif %}</p>
+
+    {% if note.draft %}<p class="draft-flag">Draft · not published until <code>draft = false</code></p>{% endif %}
+    <h1 class="note-title">{{ note.title }}</h1>
+    {% if note.subtitle %}<p class="note-deck">{{ note.subtitle }}</p>{% endif %}
+
+    <div class="byline">
+      <img class="byline-photo" src="{{ about.avatar | asset(root) }}" alt="">
+      <div>
+        <p class="byline-name">{{ about.name }}</p>
+        <p class="byline-meta">
+          {% if note.kind == "essay" %}
+          Essay · {{ note.date | longdate }} · {{ note.read_time }} min read
+          {% else %}
+          Note · <span class="status status-{{ note.status }}">● {{ note.status }}</span> · last tended {{ note.updated | longdate }}
+          {% endif %}
+          {% if note.edits > 1 and note.history %} · <a href="{{ note.history }}">edited {{ note.edits - 1 }} time{{ 's' if note.edits > 2 }}</a>{% endif %}
+        </p>
+      </div>
+    </div>
+
+    <div class="prose prose-article">{{ body }}</div>
+
+    {% if note.kind == "essay" and (prev_page or next_page) %}
+    <nav class="pager" aria-label="More essays">
+      {% if prev_page %}<a class="card" href="{{ root }}{{ prev_page.url }}"><span class="pager-label">← Previous essay</span><span class="card-title">{{ prev_page.title }}</span></a>{% else %}<span></span>{% endif %}
+      {% if next_page %}<a class="card pager-next" href="{{ root }}{{ next_page.url }}"><span class="pager-label">Next essay →</span><span class="card-title">{{ next_page.title }}</span></a>{% endif %}
+    </nav>
+    {% endif %}
+  </article>
+
+  <aside class="note-rail" aria-label="About this page">
+    {% if toc %}
+    <div>
+      <p class="menu-label">On this page</p>
+      <nav class="menu-list rail-toc">
+        {% for h in toc %}
+        <a href="#{{ h.id }}">{{ h.name | safe }}</a>
+        {% for c in h.children %}<a class="sub" href="#{{ c.id }}">{{ c.name | safe }}</a>{% endfor %}
+        {% endfor %}
+      </nav>
+    </div>
+    {% endif %}
+    {% if note.topics %}
+    <div>
+      <p class="menu-label">Topics</p>
+      <div class="tags">{% for t in note.topics %}<a href="topics.html#topic-{{ t | lower | replace(' ', '-') }}">{{ t }}</a>{% endfor %}</div>
+    </div>
+    {% endif %}
+    {% if backlinks %}
+    <div>
+      <p class="menu-label">Linked from</p>
+      <ul class="plain-list">{% for b in backlinks %}<li><a href="{{ root }}{{ b.url }}">{{ b.title }}</a></li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+    {% if paper %}
+    <div class="card">
+      <p class="card-title">Read the paper</p>
+      <p class="card-text">The full version, with methods and numbers.</p>
+      <a href="{{ paper.pdf | asset(root) }}">{{ paper.venue }} PDF →</a>
+    </div>
+    {% endif %}
+  </aside>
+</div>
+{% endblock %}

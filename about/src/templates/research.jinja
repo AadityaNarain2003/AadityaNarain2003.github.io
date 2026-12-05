@@ -1,0 +1,13 @@
+{% extends "base.jinja" %}
+{% import "partials/macros.jinja" as m %}
+
+{% block title %}Research | {{ about.name }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Research</h1>
+<p class="page-subtitle">Published work in HCI, personality computing and virtual reality</p>
+
+{% call m.section("papers", "Papers") %}
+{{ m.paper_list(research, root) }}
+{% endcall %}
+{% endblock %}

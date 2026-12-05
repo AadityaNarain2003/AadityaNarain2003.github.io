@@ -1,0 +1,75 @@
+{% import "partials/macros.jinja" as m %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {% if site.analytics_id %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.analytics_id }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.analytics_id }}');
+  </script>
+  {% endif %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}{{ site.name }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <meta property="og:title" content="{{ self.title() | trim }}">
+  <meta property="og:description" content="{{ self.description() | trim }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:image" content="{{ about.avatar | asset(root) }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@{{ about.username }}">
+  <meta name="keywords" content="{{ site.name }}, HCI, personality computing, VR, software developer">
+  <link rel="icon" href="{{ './src/images/user.ico' | asset(root) }}" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ './src/css/site.css' | asset(root) }}">
+</head>
+
+<body data-root="{{ root }}">
+
+  <div class="wrap layout">
+    <aside class="site-menu" id="site-menu" aria-label="Site menu">
+      <div class="menu-top mobile-only">
+        <span class="brand-name">{{ site.short_name }}</span>
+        <button type="button" class="icon-btn" data-close-menu aria-label="Close menu">{{ m.icon("close") }}</button>
+      </div>
+      <div class="mobile-only menu-search">{{ m.search_box("menu-search") }}</div>
+      {% for group in nav %}
+      <div class="menu-group{% if group.label == 'Tools' %} menu-group-tools{% endif %}">
+      <p class="menu-label">{{ group.label }}</p>
+      <nav class="menu-list" aria-label="{{ group.label }}">
+        {% for item in group['items'] %}
+        <a href="{{ item.href }}"{% if item.id == active %} class="active" aria-current="page"{% endif %}{% if item.random %} data-random{% endif %}>{{ item.label }}</a>
+        {% endfor %}
+      </nav>
+      </div>
+      {% endfor %}
+      <div class="menu-buttons mobile-only">
+        {% for link in site.header_links[:2] %}<a href="{{ link.href }}">{{ link.label }}</a>{% endfor %}
+        <a class="primary" href="{{ site.cv | asset(root) }}">CV</a>
+      </div>
+    </aside>
+
+    <main id="content" class="content">
+      {% block content %}{% endblock %}
+
+      <footer class="page-footer">
+        <span>This page was last edited on {{ edited | longdate }}.</span>
+        <span>
+          {% if history_url %}<a href="{{ history_url }}">View history</a> · {% endif %}
+          {% if site.repo %}<a href="{{ site.repo }}">Source</a> · {% endif %}
+          <a href="mailto:{{ site.email }}">Contact</a>
+        </span>
+      </footer>
+    </main>
+  </div>
+
+  <script type="application/json" id="site-data">{{ site_data }}</script>
+  <script src="{{ './src/js/site.js' | asset(root) }}" defer></script>
+</body>
+</html>

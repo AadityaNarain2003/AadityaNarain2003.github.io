@@ -1,0 +1,37 @@
+{% extends "base.jinja" %}
+{% import "partials/macros.jinja" as m %}
+
+{% block title %}Notebook | {{ about.name }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Notebook</h1>
+<p class="page-subtitle">Notes are evergreen pages I keep revising. Essays are finished, long-form pieces. · <a href="topics.html">Browse by topic</a></p>
+
+{% call m.section("essays", "Essays") %}
+<ul class="note-list note-list-big">
+  {% for p in essays %}
+  <li class="note-row">
+    <div>
+      <a class="wikilink" href="{{ root }}{{ p.url }}" data-slug="{{ p.slug }}">{{ p.title }}</a>
+      {% if p.subtitle %}<p class="note-sub">{{ p.subtitle }}</p>{% endif %}
+    </div>
+    <span class="note-date">{{ p.date | longdate }} · {{ p.read_time }} min</span>
+  </li>
+  {% else %}<li class="note-row muted">No essays yet.</li>{% endfor %}
+</ul>
+{% endcall %}
+
+{% call m.section("notes", "Notes") %}
+<ul class="note-list note-list-big">
+  {% for p in notes %}
+  <li class="note-row">
+    <div>
+      <a class="wikilink" href="{{ root }}{{ p.url }}" data-slug="{{ p.slug }}">{{ p.title }}</a>
+      <p class="note-sub">Last tended {{ p.updated | longdate }}</p>
+    </div>
+    <span class="status status-{{ p.status }}">● {{ p.status }}</span>
+  </li>
+  {% else %}<li class="note-row muted">No notes yet.</li>{% endfor %}
+</ul>
+{% endcall %}
+{% endblock %}
