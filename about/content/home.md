@@ -84,8 +84,8 @@ I moved to New Delhi for my last two years of school at Delhi Public School, R.K
 
 ## Co-curricular life
 
-Outside the classroom, much of my time at IIIT Hyderabad has gone into sport. I joined ASEC, the sports club, in 2022 and became a coordinator, and the club hosted more than 30 events over two years. From August 2024 to August 2025 I served as Sports Deputy Secretary, coordinating a team of 29 that ran six campus events, two of them with more than 900 participants. In this role I also designed the council's new logo, led its social media team, and built the [Sports Council website](https://sports-council.iiit.ac.in).
+Outside the classroom, much of my time at IIIT Hyderabad has gone into sport. I joined ASEC, the sports club, in 2022 and became a coordinator, and the club hosted more than 20 events over two years. From August 2024 to August 2025 I served as Sports Deputy Secretary, coordinating a team of 29 that ran six campus events, two of them with more than 900 participants. In this role I also designed the council's new logo, led its social media team, and built the [Sports Council website](https://sports-council.iiit.ac.in).
 
-Over the same two years I was a member and coordinator of TVRQC, the quizzing club, which also ran more than 30 events.
+Over the same two years I was a member and coordinator of TVRQC, the quizzing club, which also ran more than 10 events.
 
 I run too!!! I came third in the 5 km at the IIIT Run in both 2025 and 2026. At hackathons, my team made the final six at Megathon 2023 and won Megathon 2025.
