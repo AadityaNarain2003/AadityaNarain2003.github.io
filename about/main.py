@@ -523,8 +523,6 @@ class Site:
             {"label": "Notebook", "items": [
                 {"id": "notes", "label": "Notes", "href": root + "notebook/index.html#notes"},
                 {"id": "essays", "label": "Essays", "href": root + "notebook/index.html#essays"},
-                {"id": "topics", "label": "All topics", "href": root + "notebook/topics.html"},
-                {"id": "random", "label": "Random page", "href": root + "notebook/index.html", "random": True},
             ]},
             {"label": "Tools", "items": tools},
         ]
